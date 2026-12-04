@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:04/12/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -25,8 +25,121 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
+<html>
+    <head>
+        <title>Simple Calculator</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="Myscript.js"></script>
+    </head>
+    <body>
+        <div class="container">
+        <input type="text" id='display' disabled>
+        <br><br>
+        <div class="parent">
+        <div class="child">
+        <button onclick="Append('1')">1</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('2')">2</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('3')">3</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('+')">+</button>
+        </div>
+        </div>
+        <br>
+        <div class="parent">
+        <div class="child">
+        <button onclick="Append('4')">4</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('5')">5</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('6')">6</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('-')">-</button>
+        </div>
+        </div>
+        <br>
+        <div class="parent">
+        <div class="child">
+        <button onclick="Append('7')">7</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('8')">8</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('9')">9</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('*')">*</button>
+        </div>
+        </div>
+        <br>
+        <div class="parent">
+        <div class="child">
+        <button onclick="Result()">=</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('0')">0</button>
+        </div>
+        <div class="child">
+        <button onclick="Clear()">AC</button>
+        </div>
+        <div class="child">
+        <button onclick="Append('/')">/</button>
+        </div>
+        </div>
+        </div>
+    </body>
+</html>
 
+Myscript.js
+function Append(value)
+{
+    document.getElementById("display").value+=value;
+}
+
+function Clear()
+{
+    document.getElementById("display").value = " ";
+}
+
+function Result()
+{
+    expr = document.getElementById("display").value;
+    exp=document.getElementById('display').value=eval(expr);
+}
+
+style.css
+.container
+{
+    border: 3px solid rgb(0, 0, 0);
+    width: 13%;
+    padding: 10px;
+    background: linear-gradient(45deg, black, indigo, magenta);
+    border-radius: 10px;
+}
+
+.parent
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+button
+{
+    border-radius: 50%;
+    border: 2px solid purple;
+
+}
+```
 ## OUTPUT:
-
+![alt text](image.png)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
