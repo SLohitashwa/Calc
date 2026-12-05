@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:04/12/2026
+## Date:05/12/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -33,6 +33,7 @@ Publish the website in Localhost.
         <script src="Myscript.js"></script>
     </head>
     <body>
+        <h1>Lohitashwa - 26015531</h1>
         <div class="container">
         <input type="text" id='display' disabled>
         <br><br>
@@ -140,6 +141,6 @@ button
 }
 ```
 ## OUTPUT:
-![alt text](image-1.png)
+![alt text](image-2.png)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
